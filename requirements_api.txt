@@ -1,0 +1,9 @@
+fastapi[standard]
+imblearn
+joblib
+numpy
+pandas
+pyyaml
+requests
+scikit-learn
+uvicorn
